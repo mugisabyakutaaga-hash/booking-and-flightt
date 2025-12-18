@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Uganda Airlines AI Transformation Platform",
+  "description": "An enterprise-grade AI-powered platform integrating SmartServe (Customer Concierge) and AeroOps AI (Internal Operations Command Center) for Uganda's national carrier.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
